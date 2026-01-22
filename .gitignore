@@ -36,8 +36,5 @@ htmlcov/
 .env.*
 !.env.example
 
-# Alembic
-alembic.ini
-
 # Docker
 *.log
