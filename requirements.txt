@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+sqlalchemy
+psycopg[binary]
+alembic
+
+aiohttp
+
+celery
+redis
